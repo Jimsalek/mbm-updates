@@ -1,9 +1,9 @@
 {
-  "version": "1.0.5",
-  "notes": "update helper runs hidden under PowerShell and no longer loses the restarted app",
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.0.5/app-1.0.5.asar",
-  "sha256": "640d4f2918ea24ea279301d234c2a00b373751c2ca6858ba300b2a5bc12ef473",
-  "size": 120617203,
+  "version": "1.0.6",
+  "notes": "update helper runs on the app binary in node mode: no console window, restarted app stays up",
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.0.6/app-1.0.6.asar",
+  "sha256": "2ff29d83018e54570d770fd43fe6ceb6685f181ab7c70c482c08b64d292a6dca",
+  "size": 120617380,
   "electron": "45.5.0",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yaRH1"
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yaWFO"
 }
