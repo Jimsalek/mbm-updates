@@ -1,8 +1,8 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "notes": "",
-  "url": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yZf1g",
-  "sha256": "75036039c6f1da93fa71899d8b8ed8416e9acf3e1f5af212e27885ef2162b07d",
-  "size": 120603446,
+  "url": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yZ4Qx",
+  "sha256": "1c7393377192b0fefc096519d2eb5045b17b5e02f828a411d8f7d44b8dd209ef",
+  "size": 120614534,
   "electron": "45.5.0"
 }
