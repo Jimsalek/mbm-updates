@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.1",
-    "notes":  "Numbered usernames (Test_%num%), in-app self update, data folder moved to AppData.",
-    "url":  "https://github.com/Jimsalek/mbm-updates/releases/download/v1.0.1/app-1.0.1.asar",
-    "sha256":  "c2c93de91bb5c7b7c910ea6d21e7493c5d1a49b330d1a5debdb9f4b9731c3464",
-    "size":  120528024,
-    "electron":  "45.5.0"
+  "version": "1.0.2",
+  "notes": "",
+  "url": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yZf1g",
+  "sha256": "75036039c6f1da93fa71899d8b8ed8416e9acf3e1f5af212e27885ef2162b07d",
+  "size": 120603446,
+  "electron": "45.5.0"
 }
