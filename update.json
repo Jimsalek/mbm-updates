@@ -1,9 +1,20 @@
 {
-  "version": "1.0.13",
-  "notes": "restarted app shows its window again; updatepack stops leaving copies in app data",
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.0.13/app-1.0.13.asar",
-  "sha256": "b1b873f4d257a7c44470a1b6876dc2b8977deca63bbc22809bec91685619b1cf",
-  "size": 120618769,
+  "version": "1.0.14",
+  "notes": "the About page has a What's new popup: added, removed and fixed per release",
+  "changes": {
+    "added": [
+      "What's new popup: one release at a time, opened from the About page.",
+      "Every release lists what was added, what was removed and what was fixed.",
+      "The popup opens by itself once per version, so an update says what changed."
+    ],
+    "removed": [],
+    "fixed": [
+      "The update feed now carries the full change list, not a single line of text."
+    ]
+  },
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.0.14/app-1.0.14.asar",
+  "sha256": "bfedf7c3ad0a1c0bc6807b7d315a84b35aff80e8f9f54f61915da90d6e09febd",
+  "size": 120635073,
   "electron": "45.5.0",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yavO4"
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4ya9ca"
 }
