@@ -1,9 +1,9 @@
 {
-  "version": "1.0.6",
-  "notes": "update helper runs on the app binary in node mode: no console window, restarted app stays up",
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.0.6/app-1.0.6.asar",
-  "sha256": "2ff29d83018e54570d770fd43fe6ceb6685f181ab7c70c482c08b64d292a6dca",
-  "size": 120617380,
+  "version": "1.0.7",
+  "notes": "update apply refuses to close the app when the helper cannot start",
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.0.7/app-1.0.7.asar",
+  "sha256": "0138de354e5d2a450d20684a497f2b4c6b245534f059659df7c4db979e9852e7",
+  "size": 120618011,
   "electron": "45.5.0",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yaWFO"
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yaciS"
 }
