@@ -1,9 +1,9 @@
 {
-  "version": "1.0.3",
-  "notes": "",
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.0.3/app-1.0.3.asar",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yZ4Qx",
-  "sha256": "1c7393377192b0fefc096519d2eb5045b17b5e02f828a411d8f7d44b8dd209ef",
-  "size": 120614534,
-  "electron": "45.5.0"
+  "version": "1.0.4",
+  "notes": "updater: browser download url first, bounded apply script",
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.0.4/app-1.0.4.asar",
+  "sha256": "7f3a44f891d931937e7746868e1f88fe093937c610869f5ad2c0c6518e2327b6",
+  "size": 120617203,
+  "electron": "45.5.0",
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yaJoW"
 }
