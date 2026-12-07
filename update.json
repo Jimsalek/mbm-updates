@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4",
-  "notes": "updater: browser download url first, bounded apply script",
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.0.4/app-1.0.4.asar",
-  "sha256": "7f3a44f891d931937e7746868e1f88fe093937c610869f5ad2c0c6518e2327b6",
+  "version": "1.0.5",
+  "notes": "update helper runs hidden under PowerShell and no longer loses the restarted app",
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.0.5/app-1.0.5.asar",
+  "sha256": "640d4f2918ea24ea279301d234c2a00b373751c2ca6858ba300b2a5bc12ef473",
   "size": 120617203,
   "electron": "45.5.0",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yaJoW"
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yaRH1"
 }
