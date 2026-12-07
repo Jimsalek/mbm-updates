@@ -1,9 +1,9 @@
 {
-  "version": "1.0.7",
-  "notes": "update apply refuses to close the app when the helper cannot start",
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.0.7/app-1.0.7.asar",
-  "sha256": "0138de354e5d2a450d20684a497f2b4c6b245534f059659df7c4db979e9852e7",
-  "size": 120618011,
+  "version": "1.0.9",
+  "notes": "update helper copies app.asar with Electron asar handling off",
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.0.9/app-1.0.9.asar",
+  "sha256": "b715b83a555419a3800333b4f8418dc389b603124630eaccfefc80597b22c3e2",
+  "size": 120618272,
   "electron": "45.5.0",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yaciS"
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yagq7"
 }
