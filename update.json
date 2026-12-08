@@ -1,6 +1,6 @@
 {
   "version": "1.0.16",
-  "notes": "1.0.16: perf mode ตอบ !help แบบสั้น และขอ view distance 1 chunk",
+  "notes": "1.0.16: perf mode answers !help short and asks for a 1-chunk view distance",
   "changes": {
     "added": [
       "Performance mode shortens the in-game !help answer to the commands that work without the pathfinder.",
