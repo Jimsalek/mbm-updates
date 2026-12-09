@@ -1,21 +1,22 @@
 {
-  "version": "1.0.16",
-  "notes": "1.0.16: perf mode answers !help short and asks for a 1-chunk view distance",
+  "version": "1.1.0",
+  "notes": "Voice Chat music playback: drop songs on the Voice Chat page, owner-only !vc play/list/pause/resume/skip/stop/loop commands, per-bot voice toggle, shared-clock group playback with a speaker cap, and a decoded-audio cache.",
   "changes": {
     "added": [
-      "Performance mode shortens the in-game !help answer to the commands that work without the pathfinder.",
-      "The reply a chat command sends is written to the app log, so the operator sees what the sender saw."
+      "Voice Chat page: drop songs or folders onto the page and the bots play them through Simple Voice Chat.",
+      "Owner-only chat commands: !vc play <song|folder> [@Bot|all], !vc list [folder], !vc pause, !vc resume, !vc skip, !vc stop, !vc loop off|one|all.",
+      "Per-bot voice toggle, so only the bots you tick join the voice channel. Silent bots cost nothing.",
+      "Several bots can play at once, capped by a Max speakers setting (default 3, up to 10).",
+      "A group of bots starts the same song from one shared clock, so they stay in step instead of drifting.",
+      "Decoded audio is cached on disk (capped at 512 MB, oldest evicted first) so a repeat costs no ffmpeg run.",
+      "The SVC compatibility version (21, 20, 18) is a setting, because a server never advertises it."
     ],
     "removed": [],
-    "fixed": [
-      "Performance mode now asks the server for a one-chunk view distance instead of two.",
-      "Switching performance mode on or off asks a live bot for the new view distance without a reconnect.",
-      "The physics guard reports a one-chunk start as one chunk instead of assuming four."
-    ]
+    "fixed": []
   },
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.0.16/app-1.0.16.asar",
-  "sha256": "af038e43d74da15add01828ca4bd581fa5c9a889b78ef060e9f4074e14cda148",
-  "size": 120647805,
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.0/app-1.1.0.asar",
+  "sha256": "f69d86291710926c45a0901c9a92cbcfc3ba131e3c9b0f04b77d87c5587d5e92",
+  "size": 122010051,
   "electron": "45.5.0",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4yq9HV"
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4y9Alg"
 }
