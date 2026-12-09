@@ -1,14 +1,14 @@
 {
-  "version": "1.1.3",
-  "notes": "1.1.3: the voice log now prints every number the server's secret carries (port, mtu, codec, distance, keepalive) so a server whose voice port is closed is provable instead of guessed, and an unhandled rejection inside a voice handler can no longer hide from the test suite.",
+  "version": "1.1.4",
+  "notes": "1.1.4: the Voice page can now point at a different voice host or port and scan a range of UDP ports with a connected bot's own secret, so a server that forwards its voice socket somewhere other than the port it advertises is found and fixed from inside the app - no admin, no rejoin.",
   "changes": {
     "added": [],
     "removed": [],
     "fixed": []
   },
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.3/app-1.1.3.asar",
-  "sha256": "dbd3d683d4ea872a180a6a2a49ee9fa6298890f62d7a494cb21a9a3dbe31497e",
-  "size": 122021678,
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.4/app-1.1.4.asar",
+  "sha256": "23b463246168d97850afd8e6696ac5c08dd6fa6ef9b011e26617676a132dd75b",
+  "size": 122041146,
   "electron": "45.5.0",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4y-Bi5"
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4y-qmL"
 }
