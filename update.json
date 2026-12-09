@@ -1,14 +1,21 @@
 {
-  "version": "1.1.6",
-  "notes": "Voice page diagnosis: one button asks the game port and the usual voice ports with the live secret, then says which of three things is true - a port answered, the game is up while voice is blocked at the server, or the host answers nothing. When it is blocked it writes the message to send the server owner, numbers included, and copies it. Watch re-checks every 30 seconds and applies the port it finds to every voice bot with no rejoin. The connection secret is now kept separately from the UDP client, so a failed voice socket no longer makes the diagnosis unavailable, and the scanner no longer mistakes its own ephemeral port for a server.",
+  "version": "1.1.7",
+  "notes": "Voice page rebuilt around what you actually do: Playback first, the library folded away, speakers together, and one Connection panel for every troubleshooting tool. Compatibility moved to Connection, where a wrong value is a symptom rather than a setting. The What's new window now lists 1.1.4 through 1.1.7 instead of jumping back to 1.1.0.",
   "changes": {
-    "added": [],
+    "added": [
+      "Voice page, laid out by what you are doing: Playback first, then the library, the speakers, and one Connection panel for everything that goes wrong."
+    ],
     "removed": [],
-    "fixed": []
+    "fixed": [
+      "Playback sits at the top instead of last, because it is the part used every time.",
+      "The music library folds away, so adding songs is not a permanent wall on the page.",
+      "Max speakers, loop, whisper and gain stay together; compatibility moved to Connection, where a wrong value is a symptom rather than a setting.",
+      "Instructions are one line each instead of paragraphs."
+    ]
   },
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.6/app-1.1.6.asar",
-  "sha256": "cce50f69a157675b08c657f8a468161548d0459aa00a9756d1450b2dc919666b",
-  "size": 122089011,
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.7/app-1.1.7.asar",
+  "sha256": "7588dd3bc06ccd5d5248a7260fd70b5ad83fd89fa5bfd4c7fe0d1ef38b3a1fa4",
+  "size": 122091631,
   "electron": "45.5.0",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4y_k8m"
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4y_wXw"
 }
