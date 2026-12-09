@@ -1,21 +1,22 @@
 {
-  "version": "1.1.7",
-  "notes": "Voice page rebuilt around what you actually do: Playback first, the library folded away, speakers together, and one Connection panel for every troubleshooting tool. Compatibility moved to Connection, where a wrong value is a symptom rather than a setting. The What's new window now lists 1.1.4 through 1.1.7 instead of jumping back to 1.1.0.",
+  "version": "1.1.8",
+  "notes": "Voice: port scan now paces itself so a firewall cannot read it as a flood, a silent port is retried with the other cipher before it is called dead, and a server kick now shows its real reason instead of [object Object].",
   "changes": {
     "added": [
-      "Voice page, laid out by what you are doing: Playback first, then the library, the speakers, and one Connection panel for everything that goes wrong."
+      "The voice secret log now names the identifiers a probe depends on - cipher, connection id, secret id and key length - so a mismatched handshake can be told apart from a dead port."
     ],
     "removed": [],
     "fixed": [
-      "Playback sits at the top instead of last, because it is the part used every time.",
-      "The music library folds away, so adding songs is not a permanent wall on the page.",
-      "Max speakers, loop, whisper and gain stay together; compatibility moved to Connection, where a wrong value is a symptom rather than a setting.",
-      "Instructions are one line each instead of paragraphs."
+      "A silent voice port now gets one re-key with the other cipher before it is called unreachable: a server that cannot decrypt answers nothing, which is exactly what a closed port looks like from outside.",
+      "The port scan asks its short candidate list with both ciphers, so a wrong dialect guess can no longer hide an open port.",
+      "The port scan metered its packets instead of firing four hundred and sleeping four milliseconds: the old burst left at roughly a hundred thousand packets a second, which hosting flood protection drops, so an open port could be reported as c",
+      "A short scan asks three times, four hundred milliseconds apart, so one lost datagram no longer reads as a blocked server.",
+      "A full sweep now takes about four minutes on purpose rather than three minutes by accident."
     ]
   },
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.7/app-1.1.7.asar",
-  "sha256": "7588dd3bc06ccd5d5248a7260fd70b5ad83fd89fa5bfd4c7fe0d1ef38b3a1fa4",
-  "size": 122091631,
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.8/app-1.1.8.asar",
+  "sha256": "5e491c263069772574912da7c97803df53d68883013c9361f7e9c5ab869c84e0",
+  "size": 122097021,
   "electron": "45.5.0",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4y_wXw"
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4zApEk"
 }
