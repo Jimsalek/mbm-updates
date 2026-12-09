@@ -1,14 +1,14 @@
 {
-  "version": "1.1.4",
-  "notes": "1.1.4: the Voice page can now point at a different voice host or port and scan a range of UDP ports with a connected bot's own secret, so a server that forwards its voice socket somewhere other than the port it advertises is found and fixed from inside the app - no admin, no rejoin.",
+  "version": "1.1.5",
+  "notes": "Voice self test: a three second tone through the real encoder, a real UDP socket and an in-process relay, decoded back and measured (pitch, length, level). Runs with no server and no bot, straight from the Voice page, and saves the audio it heard so it can be played. Also: the secret now records whether the server permits transmission, so allow_recording=false is named in the log instead of showing up as a silent bot.",
   "changes": {
     "added": [],
     "removed": [],
     "fixed": []
   },
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.4/app-1.1.4.asar",
-  "sha256": "23b463246168d97850afd8e6696ac5c08dd6fa6ef9b011e26617676a132dd75b",
-  "size": 122041146,
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.5/app-1.1.5.asar",
+  "sha256": "abe717cab99e4272e03f693199688302ff07dac6c47cc2c27683fe6569387e83",
+  "size": 122066953,
   "electron": "45.5.0",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4y-qmL"
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4y_L0H"
 }
