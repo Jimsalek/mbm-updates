@@ -1,14 +1,14 @@
 {
-  "version": "1.1.5",
-  "notes": "Voice self test: a three second tone through the real encoder, a real UDP socket and an in-process relay, decoded back and measured (pitch, length, level). Runs with no server and no bot, straight from the Voice page, and saves the audio it heard so it can be played. Also: the secret now records whether the server permits transmission, so allow_recording=false is named in the log instead of showing up as a silent bot.",
+  "version": "1.1.6",
+  "notes": "Voice page diagnosis: one button asks the game port and the usual voice ports with the live secret, then says which of three things is true - a port answered, the game is up while voice is blocked at the server, or the host answers nothing. When it is blocked it writes the message to send the server owner, numbers included, and copies it. Watch re-checks every 30 seconds and applies the port it finds to every voice bot with no rejoin. The connection secret is now kept separately from the UDP client, so a failed voice socket no longer makes the diagnosis unavailable, and the scanner no longer mistakes its own ephemeral port for a server.",
   "changes": {
     "added": [],
     "removed": [],
     "fixed": []
   },
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.5/app-1.1.5.asar",
-  "sha256": "abe717cab99e4272e03f693199688302ff07dac6c47cc2c27683fe6569387e83",
-  "size": 122066953,
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.6/app-1.1.6.asar",
+  "sha256": "cce50f69a157675b08c657f8a468161548d0459aa00a9756d1450b2dc919666b",
+  "size": 122089011,
   "electron": "45.5.0",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4y_L0H"
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4y_k8m"
 }
