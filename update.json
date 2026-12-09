@@ -1,14 +1,14 @@
 {
-  "version": "1.1.1",
-  "notes": "1.1.1: voice handshake now walks the compatibility ladder (21 to 20 to 18), picks the cipher from the version instead of the packet layout, and names the UDP target when a server's voice port does not answer.",
+  "version": "1.1.2",
+  "notes": "1.1.2: the voice client now tells a dead UDP port from a cipher it cannot read, re-keys once when replies arrive unreadable, and remembers the compatibility number each server accepted so the next join asks for it directly.",
   "changes": {
     "added": [],
     "removed": [],
     "fixed": []
   },
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.1/app-1.1.1.asar",
-  "sha256": "d0edf1df249fffbe90ad7d97460ce0dd630f3c8ebed0cffd09d91aeaec7d7a34",
-  "size": 122016631,
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.2/app-1.1.2.asar",
+  "sha256": "63e8c9b6b3ae9c1106b05862abd024d5e76aa6896aae8c1114a695a558b269f2",
+  "size": 122021341,
   "electron": "45.5.0",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4y9j7F"
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4y9vSr"
 }
