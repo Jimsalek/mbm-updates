@@ -1,22 +1,14 @@
 {
-  "version": "1.1.0",
-  "notes": "Voice Chat music playback: drop songs on the Voice Chat page, owner-only !vc play/list/pause/resume/skip/stop/loop commands, per-bot voice toggle, shared-clock group playback with a speaker cap, and a decoded-audio cache.",
+  "version": "1.1.1",
+  "notes": "1.1.1: voice handshake now walks the compatibility ladder (21 to 20 to 18), picks the cipher from the version instead of the packet layout, and names the UDP target when a server's voice port does not answer.",
   "changes": {
-    "added": [
-      "Voice Chat page: drop songs or folders onto the page and the bots play them through Simple Voice Chat.",
-      "Owner-only chat commands: !vc play <song|folder> [@Bot|all], !vc list [folder], !vc pause, !vc resume, !vc skip, !vc stop, !vc loop off|one|all.",
-      "Per-bot voice toggle, so only the bots you tick join the voice channel. Silent bots cost nothing.",
-      "Several bots can play at once, capped by a Max speakers setting (default 3, up to 10).",
-      "A group of bots starts the same song from one shared clock, so they stay in step instead of drifting.",
-      "Decoded audio is cached on disk (capped at 512 MB, oldest evicted first) so a repeat costs no ffmpeg run.",
-      "The SVC compatibility version (21, 20, 18) is a setting, because a server never advertises it."
-    ],
+    "added": [],
     "removed": [],
     "fixed": []
   },
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.0/app-1.1.0.asar",
-  "sha256": "f69d86291710926c45a0901c9a92cbcfc3ba131e3c9b0f04b77d87c5587d5e92",
-  "size": 122010051,
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.1/app-1.1.1.asar",
+  "sha256": "d0edf1df249fffbe90ad7d97460ce0dd630f3c8ebed0cffd09d91aeaec7d7a34",
+  "size": 122016631,
   "electron": "45.5.0",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4y9Alg"
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4y9j7F"
 }
