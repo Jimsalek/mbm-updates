@@ -1,22 +1,18 @@
 {
-  "version": "1.1.8",
-  "notes": "Voice: port scan now paces itself so a firewall cannot read it as a flood, a silent port is retried with the other cipher before it is called dead, and a server kick now shows its real reason instead of [object Object].",
+  "version": "1.2.0",
+  "notes": "Voice chat removed entirely: the page, the music library, speakers, port scan, diagnose, watch, self test, the !vc command and both audio dependencies. The app is smaller and starts without an audio stack it never needed.",
   "changes": {
-    "added": [
-      "The voice secret log now names the identifiers a probe depends on - cipher, connection id, secret id and key length - so a mismatched handshake can be told apart from a dead port."
+    "added": [],
+    "removed": [
+      "The whole voice chat feature is gone: the page, the music library, the speaker list, the port scan, the diagnose and watch tools, and the self test.",
+      "The !vc chat command is gone, and so are the per-bot voice toggle and every voice setting.",
+      "ffmpeg-static and opusscript are no longer bundled - the app is smaller and starts without an audio subsystem it never used."
     ],
-    "removed": [],
-    "fixed": [
-      "A silent voice port now gets one re-key with the other cipher before it is called unreachable: a server that cannot decrypt answers nothing, which is exactly what a closed port looks like from outside.",
-      "The port scan asks its short candidate list with both ciphers, so a wrong dialect guess can no longer hide an open port.",
-      "The port scan metered its packets instead of firing four hundred and sleeping four milliseconds: the old burst left at roughly a hundred thousand packets a second, which hosting flood protection drops, so an open port could be reported as c",
-      "A short scan asks three times, four hundred milliseconds apart, so one lost datagram no longer reads as a blocked server.",
-      "A full sweep now takes about four minutes on purpose rather than three minutes by accident."
-    ]
+    "fixed": []
   },
-  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.1.8/app-1.1.8.asar",
-  "sha256": "5e491c263069772574912da7c97803df53d68883013c9361f7e9c5ab869c84e0",
-  "size": 122097021,
+  "url": "https://github.com/Jimsalek/mbm-updates/releases/download/v1.2.0/app-1.2.0.asar",
+  "sha256": "0b1ea620cc2e72771bd6da7b9d1fe041fa93ab6ff8a3af6352fa4532a4977d8f",
+  "size": 120654395,
   "electron": "45.5.0",
-  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4zApEk"
+  "apiUrl": "https://api.github.com/repos/Jimsalek/mbm-updates/releases/assets/RA_kwDOWJ65qM4zKj7b"
 }
